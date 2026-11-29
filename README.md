@@ -56,6 +56,8 @@ make
 This project is licensed under the MIT License.
 
 🙌 Acknowledgements
+Built under the guidance of my mentors **Lakshya Mittal** and **Shubham Patil**, who taught me the cube model, the search algorithms and the pattern database approach used in this project.
+
 Korf, R.E., “Finding Optimal Solutions to Rubik’s Cube Using Pattern Databases”
 
 Open-source contributions and C++ STL community
